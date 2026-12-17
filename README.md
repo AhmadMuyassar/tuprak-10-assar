@@ -1,0 +1,1 @@
+# tuprak-10-assar
