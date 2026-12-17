@@ -1,4 +1,3 @@
-# tuprak-10-assar
 # Aplikasi Prediksi Estimated Salary (`Churn_Modelling.csv`)
 
 Aplikasi web berbasis **Streamlit** untuk memprediksi nilai kontinu `EstimatedSalary` nasabah berdasarkan **5 atribut** (`CreditScore`, `Age`, `Tenure`, `Balance`, dan `Geography`) menggunakan *pipeline* regresi yang dilatih pada dataset `Churn_Modelling.csv` (10.000 baris).
